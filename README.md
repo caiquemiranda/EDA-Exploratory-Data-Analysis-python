@@ -10,7 +10,7 @@ Sete análises de dados públicos, da limpeza às conclusões. Cada pasta traz o
 | [Renda de adultos](Adult-income) | A parcela com renda alta vai de 6% a 73% conforme a escolaridade |
 | [Catálogo da Netflix](Netflix) | 69% do catálogo são filmes, e 67% das séries têm só uma temporada |
 | [Desempenho de estudantes](Student-perfomace) | Curso preparatório e condição econômica acompanham diferenças de cerca de 8 pontos |
-| [Ação da Apple](Amazon) | A ação perdeu 82% entre 2000 e 2003 e terminou 2022 valendo 820 vezes o preço de 1997 |
+| [Ação da Apple](Apple) | A ação perdeu 82% entre 2000 e 2003 e terminou 2022 valendo 820 vezes o preço de 1997 |
 
 ![Temperatura global de 1850 a 2015, com alta acelerada depois de 1975](GlobalTemperatures/img/resultado.png)
 
