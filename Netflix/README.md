@@ -1,45 +1,36 @@
-# Análise Exploratória de Dados: Netflix
+# Catálogo da Netflix
 
-## 📝 Descrição
-Este projeto realiza uma análise exploratória dos dados da Netflix, explorando o catálogo de filmes e séries, suas características e distribuição por países, gêneros e outros atributos.
+Como o catálogo da Netflix cresceu e do que ele é feito?
 
-## 🔍 Conjunto de Dados
-O conjunto de dados contém informações sobre o catálogo da Netflix, incluindo:
-- Títulos disponíveis (filmes e séries)
-- Ano de lançamento
-- Classificação etária
-- Duração
-- Gêneros
-- Países de produção
-- Descrição do conteúdo
+![Linhas: filmes e séries adicionados por ano, de 2015 a 2020](img/resultado.png)
 
-## 📊 Análises Realizadas
-- Evolução do catálogo da Netflix ao longo dos anos
-- Distribuição de conteúdo por país de origem
-- Análise de gêneros mais populares
-- Comparação entre filmes e séries
-- Tendências de classificação etária
+## Principais conclusões
 
-## 🧮 Técnicas Utilizadas
-- Estatísticas descritivas
-- Visualizações temporais e geográficas
-- Análise textual de descrições
-- Segmentação por categorias
+- **Composição:** 69% dos títulos são filmes e 31% são séries.
+- **Crescimento:** os títulos adicionados por ano passaram de 88, em 2015, para mais de 2.100 em 2019. Em 2020, só as séries continuaram crescendo.
+- **Origem:** 37% dos títulos são só dos Estados Unidos. A Índia vem em seguida, com 12%.
+- **Séries curtas:** 67% das séries têm uma única temporada.
+- **Filmes mais curtos:** a duração média caiu de 113 minutos, nos lançados na década de 2000, para 97 na de 2010.
 
-## 📚 Como Reproduzir
-1. Certifique-se de ter todas as dependências instaladas:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Execute o notebook Jupyter:
-   ```
-   jupyter notebook EDA-Netflix.ipynb
-   ```
+## Limites da análise
 
-## 📈 Principais Insights
-- [Insight destacado #1]
-- [Insight destacado #2]
-- [Insight destacado #3]
+- Os dados são um retrato de janeiro de 2021. Títulos que já tinham saído do catálogo não aparecem, o que afeta a comparação entre anos.
+- A média dos filmes inclui especiais e documentários curtos.
+- Faltam o diretor em 2.389 títulos e o país em 507.
 
-## 🔗 Referências
-- [Kaggle Netflix Dataset](https://www.kaggle.com/datasets/shivamb/netflix-shows)
+## Dados
+
+7.787 títulos e 11 colunas, em `data/netflix_data.csv`.
+
+## Como reproduzir
+
+```bash
+pip install -r requirements.txt
+jupyter notebook EDA-Netflix.ipynb
+```
+
+O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.
+
+## Fonte
+
+[Netflix Movies and TV Shows, Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)

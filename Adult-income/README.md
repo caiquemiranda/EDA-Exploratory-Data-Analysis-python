@@ -1,46 +1,35 @@
-# Análise Exploratória de Dados: Renda de Adultos
+# Renda de adultos
 
-## 📝 Descrição
-Este projeto realiza uma análise exploratória do conjunto de dados de renda de adultos, que contém informações demográficas e socioeconômicas de indivíduos, com o objetivo de prever se uma pessoa ganha mais de $50.000 por ano.
+Quais características aparecem com mais frequência entre quem ganha mais de US$ 50 mil por ano?
 
-## 🔍 Conjunto de Dados
-O conjunto de dados contém diversas características como:
-- Idade
-- Escolaridade
-- Estado civil
-- Ocupação
-- Gênero
-- Horas de trabalho por semana
-- País de origem
-- Entre outras variáveis
+![Barras: a parcela com renda alta sobe de 6% a 73% conforme a escolaridade](img/resultado.png)
 
-## 📊 Análises Realizadas
-- Distribuição de idade por faixa salarial
-- Relação entre educação e renda
-- Análise de disparidade de gênero em rendimentos
-- Influência da carga horária no salário
-- Diferenças de rendimento por país de origem
+## Principais conclusões
 
-## 🧮 Técnicas Utilizadas
-- Estatísticas descritivas
-- Visualizações com Matplotlib e Seaborn
-- Análise de correlação
-- Testes estatísticos
+- **Escolaridade:** a parcela com renda alta vai de 6% entre quem não concluiu o ensino médio a 73% entre quem tem formação profissional ou doutorado.
+- **Gênero:** 30% dos homens têm renda alta, contra 11% das mulheres.
+- **Horas de trabalho:** entre quem trabalha 40 horas por semana, são 21%. Acima disso, cerca de 40%.
+- **Estado civil:** 45% dos casados têm renda alta, contra 5% de quem nunca se casou. Parte da diferença pode vir da idade.
 
-## 📚 Como Reproduzir
-1. Certifique-se de ter todas as dependências instaladas:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Execute o notebook Jupyter:
-   ```
-   jupyter notebook EDA-Adult-income.ipynb
-   ```
+## Limites da análise
 
-## 📈 Principais Insights
-- [Insight destacado #1]
-- [Insight destacado #2]
-- [Insight destacado #3]
+- Os números mostram associação, não causa.
+- Só 24% das pessoas têm renda alta. Um modelo que sempre responda "não" acerta 76%, então a acurácia sozinha engana.
+- Há 6.465 valores marcados com `?` e 52 linhas repetidas. O notebook troca os `?` pelo valor mais comum da coluna.
 
-## 🔗 Referências
-- [UCI Machine Learning Repository - Adult Dataset](https://archive.ics.uci.edu/ml/datasets/adult)
+## Dados
+
+48.842 pessoas e 15 colunas, em `data/adult.csv`.
+
+## Como reproduzir
+
+```bash
+pip install -r requirements.txt
+jupyter notebook EDA-Adult-income.ipynb
+```
+
+O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.
+
+## Fonte
+
+[Adult, UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/adult)

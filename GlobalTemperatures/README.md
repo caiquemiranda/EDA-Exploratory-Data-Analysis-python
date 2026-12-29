@@ -1,45 +1,35 @@
-# Análise Exploratória de Dados: Temperaturas Globais
+# Temperatura global (1750 a 2015)
 
-## 📝 Descrição
-Este projeto realiza uma análise exploratória das temperaturas globais ao longo do tempo, investigando tendências, variações sazonais e padrões geográficos das mudanças climáticas.
+Quanto a temperatura da Terra mudou desde o século 19?
 
-## 🔍 Conjunto de Dados
-O conjunto de dados contém registros históricos de temperatura, incluindo:
-- Temperaturas médias globais
-- Temperaturas por país/região
-- Variações por latitude
-- Dados de temperaturas terrestres e oceânicas
-- Séries temporais de longo prazo
+![Linhas: temperatura global de 1850 a 2015, com alta acelerada depois de 1975](img/resultado.png)
 
-## 📊 Análises Realizadas
-- Tendências de aquecimento global ao longo do tempo
-- Comparação entre hemisférios norte e sul
-- Análise de anomalias de temperatura
-- Variações sazonais por região
-- Impacto de eventos climáticos históricos
+## Principais conclusões
 
-## 🧮 Técnicas Utilizadas
-- Análise de séries temporais
-- Visualizações geoespaciais
-- Detecção de outliers e anomalias
-- Análise de tendências e sazonalidade
-- Correlações com outros indicadores climáticos
+- **Aquecimento:** a média de 2006 a 2015 ficou 0,9 °C acima da média de 1850 a 1900.
+- **Continentes:** considerando só a terra firme, o aumento foi de 1,5 °C.
+- **Ritmo recente:** desde 1975, a temperatura sobe cerca de 0,16 °C por década.
+- **Recorde:** 2015 é o ano mais quente da série, e os dez mais quentes são de 1998 em diante.
 
-## 📚 Como Reproduzir
-1. Certifique-se de ter todas as dependências instaladas:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Execute o notebook Jupyter:
-   ```
-   jupyter notebook Weather-Prediction.ipynb
-   ```
+## Limites da análise
 
-## 📈 Principais Insights
-- [Insight destacado #1]
-- [Insight destacado #2]
-- [Insight destacado #3]
+- As medições antigas são menos confiáveis: a incerteza média caiu de 2,6 °C, entre 1750 e 1799, para menos de 0,1 °C a partir de 2000.
+- Os dados dos oceanos só começam em 1850 e terminam em 2015.
+- O modelo do notebook estima a temperatura global a partir da terrestre do mesmo mês. Ele não prevê o futuro.
 
-## 🔗 Referências
-- [Berkeley Earth Surface Temperature Study](http://berkeleyearth.org/data/)
-- [NASA GISS Surface Temperature Analysis](https://data.giss.nasa.gov/gistemp/) 
+## Dados
+
+3.192 meses e 9 colunas, em `data/GlobalTemperatures.csv`.
+
+## Como reproduzir
+
+```bash
+pip install -r requirements.txt
+jupyter notebook Weather-Prediction.ipynb
+```
+
+O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.
+
+## Fonte
+
+[Berkeley Earth](http://berkeleyearth.org/data/)

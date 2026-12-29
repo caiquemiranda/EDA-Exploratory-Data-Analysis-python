@@ -1,45 +1,35 @@
-# Análise Exploratória de Dados: Transfusão de Sangue
+# Doação de sangue
 
-## 📝 Descrição
-Este projeto realiza uma análise exploratória de dados relacionados à doação de sangue e transfusões, investigando padrões de doação, fatores que influenciam a frequência de doações e características dos doadores.
+Quais doadores têm mais chance de voltar a doar?
 
-## 🔍 Conjunto de Dados
-O conjunto de dados contém informações sobre doações de sangue, incluindo:
-- Recência da última doação
-- Frequência de doações
-- Volume total doado
-- Tempo desde a primeira doação
-- Características demográficas dos doadores
+![Barras: 38% de quem doou há até 3 meses voltou, contra 9% depois de um ano](img/resultado.png)
 
-## 📊 Análises Realizadas
-- Padrões de frequência de doação
-- Relação entre recência e probabilidade de nova doação
-- Segmentação de doadores por comportamento
-- Fatores que influenciam a regularidade das doações
-- Análise temporal das doações
+## Principais conclusões
 
-## 🧮 Técnicas Utilizadas
-- Estatísticas descritivas
-- Visualizações de distribuições
-- Análise de correlação
-- Segmentação RFM (Recência, Frequência, Monetário)
-- Modelagem exploratória de comportamento de doadores
+- **Tempo desde a última doação:** 38% de quem doou há até 3 meses voltou, contra 9% de quem estava parado havia mais de um ano.
+- **Frequência:** 13% de quem doou uma única vez voltou. Com mais de 15 doações, foram 49%.
+- **Coluna repetida:** o volume doado é sempre 250 vezes o número de doações, então não acrescenta informação.
+- **Modelo:** a regressão logística acerta 79% no teste, mas só identifica 6 dos 29 doadores que voltaram.
 
-## 📚 Como Reproduzir
-1. Certifique-se de ter todas as dependências instaladas:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Execute o notebook Jupyter:
-   ```
-   jupyter notebook EDA-transfusion.ipynb
-   ```
+## Limites da análise
 
-## 📈 Principais Insights
-- [Insight destacado #1]
-- [Insight destacado #2]
-- [Insight destacado #3]
+- Só 24% dos doadores voltaram. Por isso, a acurácia parece melhor do que o modelo realmente é.
+- A faixa com mais de 15 doações tem só 39 pessoas.
+- Há 215 linhas repetidas, que podem ser doadores diferentes com os mesmos números.
 
-## 🔗 Referências
-- [UCI Machine Learning Repository - Blood Transfusion Service Center Data Set](https://archive.ics.uci.edu/ml/datasets/Blood+Transfusion+Service+Center)
-- [World Health Organization - Blood Transfusion Safety](https://www.who.int/health-topics/blood-transfusion-safety)
+## Dados
+
+748 doadores e 5 colunas, em `data/transfusion.csv`.
+
+## Como reproduzir
+
+```bash
+pip install -r requirements.txt
+jupyter notebook EDA-transfusion.ipynb
+```
+
+O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.
+
+## Fonte
+
+[Blood Transfusion Service Center, UCI](https://archive.ics.uci.edu/ml/datasets/Blood+Transfusion+Service+Center)
