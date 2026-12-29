@@ -1,10 +1,8 @@
-# Preço de ação de tecnologia (1997 a 2022)
+# Preço da ação da Apple (1997 a 2022)
 
-Como se comportaram o preço, o volume e o risco de uma ação ao longo de 25 anos?
+Como se comportaram o preço, o volume e o risco da ação da Apple ao longo de 25 anos?
 
 ![Linha em escala logarítmica: queda de 82% entre 2000 e 2003 e alta até 2022](img/resultado.png)
-
-> **Atenção:** o arquivo e o notebook se chamam "amazon", mas as cotações são da **Apple**. O fechamento de US$ 182,01 em 03/01/2022, por exemplo, é o da Apple nesse dia.
 
 ## Principais conclusões
 
@@ -21,13 +19,13 @@ Como se comportaram o preço, o volume e o risco de uma ação ao longo de 25 an
 
 ## Dados
 
-6.451 pregões, de 15/05/1997 a 30/12/2022, em `data/amazon_stock_price.csv`.
+6.451 pregões, de 15/05/1997 a 30/12/2022, em `data/apple_stock_price.csv`.
 
 ## Como reproduzir
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook amazon.ipynb
+jupyter notebook apple.ipynb
 ```
 
 O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.

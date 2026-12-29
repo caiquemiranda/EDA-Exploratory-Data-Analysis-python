@@ -64,8 +64,7 @@ def renda():
 
 
 def apple():
-    # O arquivo se chama "amazon", mas as cotações são da Apple (ver Amazon/README.md)
-    df = pd.read_csv(RAIZ / "Amazon/data/amazon_stock_price.csv", parse_dates=["Date"])
+    df = pd.read_csv(RAIZ / "Apple/data/apple_stock_price.csv", parse_dates=["Date"])
     preco = df.set_index("Date")["Close"]
     fig, ax = nova_figura("A ação da Apple caiu 82% antes de disparar",
                           "Preço de fechamento em dólares, em escala logarítmica")
@@ -82,7 +81,7 @@ def apple():
         # O fundo é medido em relação ao pico anterior, e não é a mínima da série
         ax.plot(dia, preco[dia], "o", color=AZUL, markersize=8, markeredgecolor="white", markeredgewidth=2)
         ax.annotate(texto, (dia, preco[dia]), xytext=desloca, textcoords="offset points", color=TINTA)
-    salvar(fig, "Amazon")
+    salvar(fig, "Apple")
 
 
 def cirrose():
