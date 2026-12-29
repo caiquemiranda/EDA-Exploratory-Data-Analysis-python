@@ -1,45 +1,34 @@
-# Análise Exploratória de Dados: Desempenho de Estudantes
+# Desempenho de estudantes
 
-## 📝 Descrição
-Este projeto realiza uma análise exploratória dos fatores que influenciam o desempenho acadêmico dos estudantes, investigando variáveis sociodemográficas, comportamentais e institucionais.
+O que diferencia as notas de matemática, leitura e escrita?
 
-## 🔍 Conjunto de Dados
-O conjunto de dados contém informações sobre estudantes, incluindo:
-- Características demográficas (idade, gênero, background familiar)
-- Ambiente social e familiar
-- Hábitos de estudo
-- Atividades extracurriculares
-- Desempenho em diferentes disciplinas
+![Barras: médias maiores com curso preparatório e com almoço padrão](img/resultado.png)
 
-## 📊 Análises Realizadas
-- Correlação entre variáveis socioeconômicas e desempenho
-- Impacto do ambiente familiar no rendimento escolar
-- Diferenças de desempenho entre disciplinas
-- Relação entre hábitos de estudo e notas
-- Padrões de progresso ao longo do tempo
+## Principais conclusões
 
-## 🧮 Técnicas Utilizadas
-- Estatísticas descritivas e inferenciais
-- Visualizações multivariadas
-- Análise de correlação e regressão
-- Testes de hipóteses
-- Segmentação de perfis de estudantes
+- **Curso preparatório:** quem concluiu o curso tirou, em média, 72,7. Quem não fez, 65,0.
+- **Condição econômica:** alunos com almoço padrão tiveram média 70,8, contra 62,2 dos que recebem almoço gratuito ou com desconto.
+- **Gênero:** as meninas foram melhor em leitura (72,6 contra 65,5) e os meninos em matemática (68,7 contra 63,6).
+- **Leitura e escrita andam juntas:** a correlação entre as duas notas é de 0,95.
 
-## 📚 Como Reproduzir
-1. Certifique-se de ter todas as dependências instaladas:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Execute o notebook Jupyter:
-   ```
-   jupyter notebook EDA-Student-perfomace.ipynb
-   ```
+## Limites da análise
 
-## 📈 Principais Insights
-- [Insight destacado #1]
-- [Insight destacado #2]
-- [Insight destacado #3]
+- As diferenças mostram associação. Não dá para afirmar que o curso causou a nota maior.
+- Os dados não trazem escola, data nem hábitos de estudo.
 
-## 🔗 Referências
-- [UCI Machine Learning Repository - Student Performance Data Set](https://archive.ics.uci.edu/ml/datasets/student+performance)
-- [Research on Student Academic Performance](https://www.researchgate.net/publication/256194299_Predicting_student_performance_A_solution_to_the_2010_KDD_Challenge)
+## Dados
+
+1.000 estudantes e 8 colunas, em `data/StudentsPerformance.csv`.
+
+## Como reproduzir
+
+```bash
+pip install -r requirements.txt
+jupyter notebook EDA-Student-perfomace.ipynb
+```
+
+O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.
+
+## Fonte
+
+[Students Performance in Exams, Kaggle](https://www.kaggle.com/datasets/spscientist/students-performance-in-exams)
