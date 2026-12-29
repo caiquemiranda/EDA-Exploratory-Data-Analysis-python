@@ -1,45 +1,35 @@
-# Análise Exploratória de Dados: Cirrose Hepática
+# Cirrose biliar primária
 
-## 📝 Descrição
-Este projeto realiza uma análise exploratória de dados relacionados à cirrose hepática, investigando fatores de risco, progressão da doença e resultados clínicos em pacientes.
+Quais exames e condições acompanham a mortalidade dos pacientes?
 
-## 🔍 Conjunto de Dados
-O conjunto de dados contém informações sobre pacientes com cirrose hepática, incluindo:
-- Características demográficas dos pacientes
-- Resultados de exames laboratoriais
-- Fatores de risco e comorbidades
-- Medicamentos e tratamentos
-- Desfechos clínicos
+![Barras: a mortalidade sobe de 16% a 77% conforme a bilirrubina](img/resultado.png)
 
-## 📊 Análises Realizadas
-- Distribuição de casos por idade, gênero e fatores de risco
-- Correlação entre variáveis clínicas e laboratoriais
-- Análise de sobrevivência
-- Identificação de preditores de prognóstico
-- Influência de diferentes tratamentos nos resultados
+## Principais conclusões
 
-## 🧮 Técnicas Utilizadas
-- Estatísticas descritivas e inferenciais
-- Visualização de dados biomédicos
-- Análise de correlação
-- Testes estatísticos para dados médicos
-- Modelagem exploratória de fatores de risco
+- **Bilirrubina:** a mortalidade vai de 16%, com até 1,2 mg/dL, a 77%, acima de 6 mg/dL.
+- **Estágio da doença:** 10% dos pacientes no estágio 1 morreram, contra 58% no estágio 4.
+- **Tratamento:** a mortalidade foi parecida com D-penicilamina (41%) e com placebo (39%).
 
-## 📚 Como Reproduzir
-1. Certifique-se de ter todas as dependências instaladas:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Execute o notebook Jupyter:
-   ```
-   jupyter notebook EDA-Cirrhosis.ipynb
-   ```
+## Limites da análise
 
-## 📈 Principais Insights
-- [Insight destacado #1]
-- [Insight destacado #2]
-- [Insight destacado #3]
+- Os percentuais não descontam o tempo de acompanhamento, diferente para cada paciente. O ideal seria uma análise de sobrevivência.
+- 89% dos pacientes são mulheres.
+- 106 dos 418 pacientes não participaram do ensaio e estão sem vários exames.
+- É um estudo de dados, sem valor para decisões médicas.
 
-## 🔗 Referências
-- [Mayo Clinic - Cirrhosis](https://www.mayoclinic.org/diseases-conditions/cirrhosis/symptoms-causes/syc-20351487)
-- [Kaggle Cirrhosis Dataset](https://www.kaggle.com/datasets/fedesoriano/cirrhosis-prediction-dataset)
+## Dados
+
+418 pacientes e 20 colunas, em `data/cirrhosis.csv`. Durante o acompanhamento, 161 morreram e 25 receberam transplante.
+
+## Como reproduzir
+
+```bash
+pip install -r requirements.txt
+jupyter notebook EDA-Cirrhosis.ipynb
+```
+
+O gráfico acima é gerado pelo script [`gerar_graficos.py`](../gerar_graficos.py), na raiz do repositório.
+
+## Fonte
+
+[Cirrhosis Prediction Dataset, Kaggle](https://www.kaggle.com/datasets/fedesoriano/cirrhosis-prediction-dataset)
